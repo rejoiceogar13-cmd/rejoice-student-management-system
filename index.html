@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Rejoice | Student Management System</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="topbar"><div class="logo">RS</div><div><h1>Student Management System</h1><p>Rejoice's student records dashboard</p></div></header>
+<main class="container">
+<section class="welcome"><div><p class="eyebrow">STUDENT RECORDS</p><h2>Dashboard</h2><p class="muted">Register and manage student information in one place.</p></div><div class="count-card"><span>Total students</span><strong id="studentCount">0</strong></div></section>
+<section class="panel"><h2>Register a student</h2><p class="muted">Enter the student's details below.</p>
+<form id="studentForm"><input type="hidden" id="editId"><div class="grid">
+<label>Full name<input id="fullName" required placeholder="Enter full name"></label>
+<label>Matric number<input id="matricNumber" required placeholder="Enter matric number"></label>
+<label>Department<input id="department" required placeholder="Enter department"></label>
+<label>Level<select id="level" required><option value="">Select level</option><option>100</option><option>200</option><option>300</option><option>400</option><option>500</option></select></label>
+<label>Email address<input id="email" type="email" required placeholder="Enter email address"></label>
+<label>Phone number<input id="phone" type="tel" required placeholder="Enter phone number"></label>
+</div><button class="primary" id="submitBtn">Register student</button><button class="secondary" id="cancelEdit" type="button" hidden>Cancel edit</button></form></section>
+<section class="panel"><div class="records-head"><div><h2>Registered students</h2><p class="muted">View, search and manage student records.</p></div><input id="searchInput" class="search" type="search" placeholder="Search students..."></div>
+<div class="table-wrap"><table><thead><tr><th>Full name</th><th>Matric number</th><th>Department</th><th>Level</th><th>Email</th><th>Phone</th><th>Actions</th></tr></thead><tbody id="studentTable"><tr><td colspan="7" class="empty">No students registered yet.</td></tr></tbody></table></div></section>
+<p class="footer">Rejoice's Student Management System</p></main><script src="script.js"></script></body></html>
